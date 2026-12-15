@@ -46,7 +46,7 @@ Learners can open a rhythm-specific video module, compare animated ECG waveform 
 - A selectable case for each of the nine rhythm-library entries.
 - Structured patient information, situation summaries, and key findings.
 - Scenario and treatment views with hover and click selection.
-- Treatment images for NSR, AFib, VFib, atrial flutter, sinus tachycardia, VTach, SVT, and WPW.
+- Treatment images for all nine rhythms.
 - A collapsible case-study list.
 - Graceful placeholder messaging when a treatment image is unavailable.
 
@@ -73,7 +73,7 @@ Learners can open a rhythm-specific video module, compare animated ECG waveform 
 
 ### Ectopic Atrial Rhythm support
 
-EAR is represented in the rhythm library, sidebar, simulator, centralized video map, ECG waveform viewer, BPM metadata, rhythm characteristics, and case-study scenario. Its simulator uses the dedicated `public/videos/ectopic_atrial.mp4` animation. A dedicated EAR treatment image is not currently present, so the Treatment view displays the built-in missing-asset message.
+EAR is represented in the rhythm library, sidebar, simulator, centralized video map, ECG waveform viewer, BPM metadata, rhythm characteristics, and case-study scenario. Its simulator uses the dedicated `public/videos/ectopic_atrial.mp4` animation. Its case study includes both scenario and treatment images.
 
 ### Interface and accessibility details
 
@@ -151,6 +151,9 @@ npm run dev      # Start the development server
 npm run build    # Create a production build in dist/
 npm run preview  # Preview the production build locally
 npm run lint     # Run ESLint across the project
+npm run audit:weight  # After a build: list file sizes and unused files in dist/
+npm run test:network  # With `npm run preview` running: Slow 4G download test for every page
+npm run test:load     # With `npm run preview` running and k6 installed: 200-user load test
 ```
 
 ## Application Routes
@@ -170,9 +173,13 @@ npm run lint     # Run ESLint across the project
 
 ```text
 Cardiac-Simulation-React/
+├── docs/
+│   ├── EPICS.md                 # EPICS docs: hosting, deployment, testing, copyright
+│   └── testing/                 # Load, network, page-weight and usability testing
 ├── public/
 │   ├── assets/                  # Icons, ECG images, case-study media, and reference PDFs
 │   └── videos/                  # Current and retained rhythm animation videos
+├── scripts/                     # Page weight audit, Slow 4G network test and k6 load test
 ├── src/
 │   ├── components/              # ECGWaveform and RhythmCard
 │   ├── data/                    # Rhythms, video paths, quizzes, and scenarios
@@ -256,7 +263,16 @@ Coordinate before changing shared data structures or replacing media files. Exis
 
 ## Verified Next Steps
 
-The current simulator UI explicitly marks broader controls as unfinished and lists potential extensions for rate/conduction controls, medication-driven outcomes, anatomical hotspots, and a labeled 3D heart. The case-study UI also exposes a missing-asset placeholder for the EAR treatment visual. These are implementation gaps visible in the current codebase, not completed features.
+The current simulator UI explicitly marks broader controls as unfinished and lists potential extensions for rate/conduction controls, medication-driven outcomes, anatomical hotspots, and a labeled 3D heart. These are implementation gaps visible in the current codebase, not completed features.
+
+## EPICS and Testing Documentation
+
+- [`docs/EPICS.md`](docs/EPICS.md): EPICS reference documentation covering hosting requirements, deployment for common servers, test results and copyright.
+- [`docs/testing/`](docs/testing/README.md): results of the 200-user load test, the page weight and Slow 4G network test, and the usability testing kit.
+
+## License
+
+Copyright (C) 2025 - 2026 EPICS Cardiac Simulator Team. Released under the MIT License; see [`LICENSE`](LICENSE).
 
 ## Educational Use Disclaimer
 
