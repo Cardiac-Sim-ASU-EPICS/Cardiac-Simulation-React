@@ -4,7 +4,7 @@ The EPICS Cardiac Simulator is a browser-based cardiac rhythm training applicati
 
 The project is intended for emergency medical and fire-service learners, instructors, EPICS team members, contributors, and anyone practicing foundational rhythm recognition and cardiac-response decisions. It is an educational tool—not a diagnostic device or a substitute for local protocols, clinical judgment, or formal medical training.
 
-Repository: [github.com/vinayramasamy1/Cardiac-Simulation-React](https://github.com/vinayramasamy1/Cardiac-Simulation-React)
+Repository: [github.com/Cardiac-Sim-ASU-EPICS/Cardiac-Simulation-React](https://github.com/Cardiac-Sim-ASU-EPICS/Cardiac-Simulation-React)
 
 ## Current User Experience
 
@@ -121,7 +121,7 @@ The standard rhythm simulator uses HTML video assets. The EKG Waveforms and Real
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/vinayramasamy1/Cardiac-Simulation-React.git
+   git clone https://github.com/Cardiac-Sim-ASU-EPICS/Cardiac-Simulation-React.git
    ```
 
 2. Enter the project directory:
