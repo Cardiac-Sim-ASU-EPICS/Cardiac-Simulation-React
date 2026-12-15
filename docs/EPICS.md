@@ -173,6 +173,8 @@ Full details, raw data and the scripts are in [`docs/testing/`](testing/README.m
 
 Copyright (C) 2025 - 2026 EPICS Cardiac Simulator Team
 
+The EPICS Cardiac Simulator Team holds the copyright as a whole. The project is released under the MIT License; see [`LICENSE`](../LICENSE).
+
 Team members:
 
 - Daniela DeMarco

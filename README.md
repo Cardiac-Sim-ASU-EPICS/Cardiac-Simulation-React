@@ -270,6 +270,10 @@ The current simulator UI explicitly marks broader controls as unfinished and lis
 - [`docs/EPICS.md`](docs/EPICS.md): EPICS reference documentation covering hosting requirements, deployment for common servers, test results and copyright.
 - [`docs/testing/`](docs/testing/README.md): results of the 200-user load test, the page weight and Slow 4G network test, and the usability testing kit.
 
+## License
+
+Copyright (C) 2025 - 2026 EPICS Cardiac Simulator Team. Released under the MIT License; see [`LICENSE`](LICENSE).
+
 ## Educational Use Disclaimer
 
 This project is intended for education and training only. It is not a diagnostic device and must not be used for real-world clinical decision-making.
