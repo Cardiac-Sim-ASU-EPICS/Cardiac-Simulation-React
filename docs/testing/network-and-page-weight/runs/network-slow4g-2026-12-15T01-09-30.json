@@ -1,0 +1,893 @@
+{
+  "profile": "slow4g",
+  "baseUrl": "http://localhost:4173",
+  "ranAt": "2026-12-15T01-09-30",
+  "results": [
+    {
+      "scenario": "Home",
+      "steps": [
+        {
+          "step": "Open /",
+          "requests": 9,
+          "transferredBytes": 136019,
+          "finishSeconds": 2.6,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-rhythms.svg",
+              "bytes": 747
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Rhythms",
+      "steps": [
+        {
+          "step": "Open /rhythms",
+          "requests": 16,
+          "transferredBytes": 1623912,
+          "finishSeconds": 10.92,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/ecg/atrial-fibrillation.jpg",
+              "bytes": 792803
+            },
+            {
+              "file": "/assets/ecg/normal-sinus.jpg",
+              "bytes": 490192
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/ecg/sinus-tachycardia.jpg",
+              "bytes": 119517
+            },
+            {
+              "file": "/assets/ecg/supraventricular-tachycardia.jpg",
+              "bytes": 28024
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "EKG Waveforms",
+      "steps": [
+        {
+          "step": "Open /ekg-waveforms",
+          "requests": 8,
+          "transferredBytes": 135272,
+          "finishSeconds": 2.87,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-case-studies.svg",
+              "bytes": 746
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Case Studies",
+      "steps": [
+        {
+          "step": "Open /case-studies",
+          "requests": 26,
+          "transferredBytes": 2552094,
+          "finishSeconds": 16.13,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/casestudypngs/ventricular-tachycardia-treatment.png",
+              "bytes": 392030
+            },
+            {
+              "file": "/assets/casestudypngs/atrial-fibrillation-treatment.png",
+              "bytes": 333088
+            },
+            {
+              "file": "/assets/casestudypngs/atrial-flutter-treatment.png",
+              "bytes": 326406
+            },
+            {
+              "file": "/assets/casestudypngs/supraventricular-tachycardia-treatment.png",
+              "bytes": 302656
+            },
+            {
+              "file": "/assets/casestudypngs/ventricular-fibrillation-treatment.png",
+              "bytes": 289660
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Reviews",
+      "steps": [
+        {
+          "step": "Open /reviews",
+          "requests": 10,
+          "transferredBytes": 136678,
+          "finishSeconds": 3.1,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-rhythms.svg",
+              "bytes": 747
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Reviews: Heart Anatomy quiz",
+      "steps": [
+        {
+          "step": "Open /reviews/heart-anatomy",
+          "requests": 8,
+          "transferredBytes": 135272,
+          "finishSeconds": 2.6,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-case-studies.svg",
+              "bytes": 746
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Reviews: Medication quiz",
+      "steps": [
+        {
+          "step": "Open /reviews/medication",
+          "requests": 8,
+          "transferredBytes": 135272,
+          "finishSeconds": 2.59,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-case-studies.svg",
+              "bytes": 746
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Reviews: Heart Conditions quiz",
+      "steps": [
+        {
+          "step": "Open /reviews/heart-conditions",
+          "requests": 8,
+          "transferredBytes": 135272,
+          "finishSeconds": 2.62,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-case-studies.svg",
+              "bytes": 746
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Real Time Mode",
+      "steps": [
+        {
+          "step": "Open /real-time-mode",
+          "requests": 8,
+          "transferredBytes": 135272,
+          "finishSeconds": 2.65,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-case-studies.svg",
+              "bytes": 746
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Page not found",
+      "steps": [
+        {
+          "step": "Open /this-page-does-not-exist",
+          "requests": 8,
+          "transferredBytes": 135272,
+          "finishSeconds": 2.58,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-case-studies.svg",
+              "bytes": 746
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Normal Sinus Rhythm",
+      "steps": [
+        {
+          "step": "Open /sim/normal-sinus",
+          "requests": 9,
+          "transferredBytes": 1487592,
+          "finishSeconds": 10.2,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/NSR-New.mp4",
+              "bytes": 1352320
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Atrial Fibrillation",
+      "steps": [
+        {
+          "step": "Open /sim/atrial-fibrillation",
+          "requests": 9,
+          "transferredBytes": 1710218,
+          "finishSeconds": 11.29,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/AFib.mp4",
+              "bytes": 1574946
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Ventricular Fibrillation",
+      "steps": [
+        {
+          "step": "Open /sim/ventricular-fibrillation",
+          "requests": 9,
+          "transferredBytes": 1434216,
+          "finishSeconds": 9.77,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/VFib.mp4",
+              "bytes": 1298944
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Atrial Flutter",
+      "steps": [
+        {
+          "step": "Open /sim/atrial-flutter",
+          "requests": 9,
+          "transferredBytes": 2615546,
+          "finishSeconds": 16.38,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/AtrialFlutter.mp4",
+              "bytes": 2480274
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Sinus Tachycardia",
+      "steps": [
+        {
+          "step": "Open /sim/sinus-tachycardia",
+          "requests": 9,
+          "transferredBytes": 1515064,
+          "finishSeconds": 10.27,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/STach.mp4",
+              "bytes": 1379792
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Ventricular Tachycardia",
+      "steps": [
+        {
+          "step": "Open /sim/ventricular-tachycardia",
+          "requests": 9,
+          "transferredBytes": 1592207,
+          "finishSeconds": 10.67,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/VTach.mp4",
+              "bytes": 1456935
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Supraventricular Tachycardia",
+      "steps": [
+        {
+          "step": "Open /sim/supraventricular-tachycardia",
+          "requests": 9,
+          "transferredBytes": 2444562,
+          "finishSeconds": 15.43,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/SuperTach.mp4",
+              "bytes": 2309290
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Wolff-Parkinson-White (WPW)",
+      "steps": [
+        {
+          "step": "Open /sim/wpw",
+          "requests": 9,
+          "transferredBytes": 1223449,
+          "finishSeconds": 8.61,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/wolff-parkinsons-white.mp4",
+              "bytes": 1088177
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: Ectopic Atrial Rhythm",
+      "steps": [
+        {
+          "step": "Open /sim/ectopic-atrial-rhythm",
+          "requests": 9,
+          "transferredBytes": 1528054,
+          "finishSeconds": 10.32,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/ectopic_atrial.mp4",
+              "bytes": 1392782
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Tour: a first visit",
+      "steps": [
+        {
+          "step": "Open /",
+          "requests": 9,
+          "transferredBytes": 136019,
+          "finishSeconds": 2.59,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            },
+            {
+              "file": "/assets/icon-rhythms.svg",
+              "bytes": 747
+            }
+          ]
+        },
+        {
+          "step": "Click Rhythms in top bar",
+          "requests": 9,
+          "transferredBytes": 1488767,
+          "finishSeconds": 8.94,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/ecg/atrial-fibrillation.jpg",
+              "bytes": 792803
+            },
+            {
+              "file": "/assets/ecg/normal-sinus.jpg",
+              "bytes": 490192
+            },
+            {
+              "file": "/assets/ecg/sinus-tachycardia.jpg",
+              "bytes": 119517
+            },
+            {
+              "file": "/assets/ecg/supraventricular-tachycardia.jpg",
+              "bytes": 28024
+            },
+            {
+              "file": "/assets/ecg/wpw.jpg",
+              "bytes": 27001
+            }
+          ]
+        },
+        {
+          "step": "Click Atrial Fibrillation card",
+          "requests": 2,
+          "transferredBytes": 1575073,
+          "finishSeconds": 9.6,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/AFib.mp4",
+              "bytes": 1574946
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 127
+            }
+          ]
+        },
+        {
+          "step": "Click Case Studies in top bar",
+          "requests": 19,
+          "transferredBytes": 2416949,
+          "finishSeconds": 14.1,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/casestudypngs/ventricular-tachycardia-treatment.png",
+              "bytes": 392030
+            },
+            {
+              "file": "/assets/casestudypngs/atrial-fibrillation-treatment.png",
+              "bytes": 333088
+            },
+            {
+              "file": "/assets/casestudypngs/atrial-flutter-treatment.png",
+              "bytes": 326406
+            },
+            {
+              "file": "/assets/casestudypngs/supraventricular-tachycardia-treatment.png",
+              "bytes": 302656
+            },
+            {
+              "file": "/assets/casestudypngs/ventricular-fibrillation-treatment.png",
+              "bytes": 289660
+            }
+          ]
+        },
+        {
+          "step": "Click Reviews in top bar",
+          "requests": 3,
+          "transferredBytes": 913,
+          "finishSeconds": 0.6,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/icon-real-time-mode.svg",
+              "bytes": 659
+            },
+            {
+              "file": "/assets/icon-rhythms.svg",
+              "bytes": 127
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 127
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Sim: switch rhythms with the sidebar",
+      "steps": [
+        {
+          "step": "Open /sim/normal-sinus",
+          "requests": 9,
+          "transferredBytes": 1487592,
+          "finishSeconds": 10.1,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/NSR-New.mp4",
+              "bytes": 1352320
+            },
+            {
+              "file": "/assets/index-BVkRnbCL.js",
+              "bytes": 120875
+            },
+            {
+              "file": "/assets/index-B1R3wP4S.css",
+              "bytes": 9646
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 1091
+            },
+            {
+              "file": "/assets/logo.svg",
+              "bytes": 832
+            }
+          ]
+        },
+        {
+          "step": "Switch to Ventricular Fibrillation",
+          "requests": 2,
+          "transferredBytes": 1299071,
+          "finishSeconds": 7.82,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/VFib.mp4",
+              "bytes": 1298944
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 127
+            }
+          ]
+        },
+        {
+          "step": "Switch to Ventricular Tachycardia",
+          "requests": 2,
+          "transferredBytes": 1457062,
+          "finishSeconds": 8.68,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/videos/VTach.mp4",
+              "bytes": 1456935
+            },
+            {
+              "file": "/vite.svg",
+              "bytes": 127
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "scenario": "Case Studies: click through every case",
+      "steps": [
+        {
+          "step": "Open /case-studies",
+          "requests": 26,
+          "transferredBytes": 2552094,
+          "finishSeconds": 16.12,
+          "timedOut": false,
+          "biggestFiles": [
+            {
+              "file": "/assets/casestudypngs/ventricular-tachycardia-treatment.png",
+              "bytes": 392030
+            },
+            {
+              "file": "/assets/casestudypngs/atrial-fibrillation-treatment.png",
+              "bytes": 333088
+            },
+            {
+              "file": "/assets/casestudypngs/atrial-flutter-treatment.png",
+              "bytes": 326406
+            },
+            {
+              "file": "/assets/casestudypngs/supraventricular-tachycardia-treatment.png",
+              "bytes": 302656
+            },
+            {
+              "file": "/assets/casestudypngs/ventricular-fibrillation-treatment.png",
+              "bytes": 289660
+            }
+          ]
+        },
+        {
+          "step": "Open every case and its Treatment view",
+          "requests": 0,
+          "transferredBytes": 0,
+          "finishSeconds": 0,
+          "timedOut": false,
+          "biggestFiles": []
+        }
+      ]
+    }
+  ]
+}

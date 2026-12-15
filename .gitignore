@@ -25,3 +25,5 @@ dist-ssr
 
 
 info.txt
+# Local Claude Code session history (keep out of the repo)
+CLAUDE_CODE_HISTORY.md
